@@ -1,0 +1,9 @@
+# Pinned where it matters: the models were saved with scikit-learn 1.7.2.
+# Loading them with another scikit-learn version can silently change predictions.
+# Use Python 3.11-3.13 (scikit-learn 1.7.2 supports these).
+streamlit>=1.40,<2
+pandas>=2.2,<3.1
+numpy>=1.26,<2.4
+scikit-learn==1.7.2
+joblib>=1.3
+plotly>=5.18
